@@ -33,8 +33,7 @@ Aplikasi monitoring dan prediksi kenyamanan termal secara *real-time* menggunaka
 
 ### 1. Clone Repositori
 ```bash
-git clone <url-repositori-anda>
-cd Final_Project_GUI
+git clone https://github.com/farel-dev68/Klasifikasi-Kenyamanan-Thermal
 ```
 
 ### 2. Buat & Aktifkan Virtual Environment
